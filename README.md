@@ -17,7 +17,7 @@ This project collects voltage, current, and energy readings and visualizes them 
 
 ## 🛠️ Tech Stack
 
-- **Backend**: Laravel 10+ (PHP 8.1+)
+- **Backend**: Laravel 12 (PHP 8.1+)
 - **Frontend**: Vue 3 + Inertia.js
 - **Database**: MySQL (XAMPP for local dev)
 - **Charts**: Chart.js
